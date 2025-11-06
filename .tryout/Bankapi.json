@@ -1,0 +1,18 @@
+{
+  "type": "API",
+  "/": {
+    "requests": [
+      {
+        "name": "req-1",
+        "contentType": "application/json",
+        "content": {
+          "userID": "abc123",
+          "query": "Hi!"
+        },
+        "queryParams": {},
+        "pathParams": {}
+      }
+    ],
+    "defaultRequest": "req-1"
+  }
+}
